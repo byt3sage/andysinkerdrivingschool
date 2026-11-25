@@ -585,6 +585,12 @@ h1 {
   object-fit: contain;
 }
 
+.reviews-section {
+  padding: clamp(2rem, 4vw, 3rem) 0;
+  background: #f9f5ec;
+  border-top: 1px solid #e4ddd2;
+}
+
 .site-footer {
   padding: 2rem 0 1rem;
   background: #242a30;

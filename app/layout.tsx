@@ -135,6 +135,15 @@ export default function RootLayout({
           {children}
         </main>
         <AccreditationBanner />
+        <section className="reviews-section" aria-label="Google reviews">
+          <div className="site-shell">
+            <div
+              className="elfsight-app-2402e9e8-b3c9-4647-95cc-5a019ac0a536"
+              data-elfsight-app-lazy=""
+            />
+          </div>
+          <Script src="https://elfsightcdn.com/platform.js" strategy="afterInteractive" />
+        </section>
         <footer className="site-footer">
           <div className="site-shell footer-grid">
             <div>
